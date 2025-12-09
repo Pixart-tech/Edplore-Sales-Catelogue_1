@@ -68,6 +68,12 @@ import {
   UKG_KANNADA_PDF,
   UKG_RHYMES_AND_STORIES_PDF,
   UKG_TAMIL_PDF,
+  UKG_ENGLISH_SKILLBOOK_PDF,
+  UKG_MATHS_SKILLBOOK_PDF,
+  LKG_ENGLISH_SKILLBOOK_PDF,
+  LKG_MATHS_SKILLBOOK_PDF,
+  NUR_ENGLISH_SKILLBOOK_PDF,
+  NUR_MATHS_SKILLBOOK_PDF,
 } from './assets';
 
 export const CURRICULUM_DATA: Curriculum = {
@@ -130,7 +136,12 @@ export const CURRICULUM_DATA: Curriculum = {
   Nursery: [
     {
       name: 'Eng skill book',
-      core: [{ name: 'ABCD caps', pdfAsset: NUR_ABCD_CAPS_PDF }],
+      core: [{ name: 'ABCD caps', pdfAsset: NUR_ABCD_CAPS_PDF },
+        {
+          name: 'English Skill Book',
+          pdfAsset: NUR_ENGLISH_SKILLBOOK_PDF,
+        }
+      ],
       variations: [
         { name: 'ABCD caps & small', pdfAsset: NUR_ABCD_CAPS_AND_SMALL_PDF },
         { name: 'ABCD small', pdfAsset: NUR_ABCD_SMALL_PDF },
@@ -153,7 +164,12 @@ export const CURRICULUM_DATA: Curriculum = {
     },
     {
       name: 'Math skill',
-      core: [{ name: '1-20', pdfAsset: NUR_MATHS_1_20_PDF }],
+      core: [{ name: '1-20', pdfAsset: NUR_MATHS_1_20_PDF },
+        {
+          name: 'Math Skill Book',
+          pdfAsset: NUR_MATHS_SKILLBOOK_PDF,
+        }
+      ],
       variations: [],
       addOns: [{ name: '21-50', pdfAsset: NUR_MATHS_21_50_PDF }],
     },
@@ -202,7 +218,8 @@ export const CURRICULUM_DATA: Curriculum = {
   LKG: [
     {
       name: 'Eng skill book',
-      core: [{ name: 'small + vowels', pdfAsset: LKG_SMALL_VOWELS_PDF }],
+      core: [{ name: 'small + vowels', pdfAsset: LKG_SMALL_VOWELS_PDF},
+             {name:'English Skill Book', pdfAsset: LKG_ENGLISH_SKILLBOOK_PDF,}],
       variations: [{ name: 'caps + vowels', pdfAsset: LKG_CAPS_VOWELS_PDF }],
       addOns: [],
     },
@@ -214,7 +231,12 @@ export const CURRICULUM_DATA: Curriculum = {
     },
     {
       name: 'Math skill',
-      core: [{ name: '1-50 and 1-10 NN', pdfAsset: LKG_MATHS_1_50_AND_1_10_NN_PDF }],
+      core: [{ name: '1-50 and 1-10 NN', pdfAsset: LKG_MATHS_1_50_AND_1_10_NN_PDF },
+        {
+          name: 'Math Skill Book',
+          pdfAsset: LKG_MATHS_SKILLBOOK_PDF,
+        }
+      ],
       variations: [],
       addOns: [{ name: '51-100', pdfAsset: LKG_MATHS_51_100_PDF }],
     },
@@ -283,6 +305,10 @@ export const CURRICULUM_DATA: Curriculum = {
       name: 'Eng skill book',
       core: [
         {
+          name:'English Skill Book',
+          pdfAsset: UKG_ENGLISH_SKILLBOOK_PDF,
+        },
+        {
           name: 'without cursive+ long vowels + blends + diagraphs + simple sentences',
           pdfAsset: UKG_ENGLISH_SKILL_PDF,
         },
@@ -294,16 +320,20 @@ export const CURRICULUM_DATA: Curriculum = {
       name: 'Eng work book',
       core: [
         {
-          name: 'without cursive+ long vowels + blends + diagraphs + simple sentences',
+          name: 'English work book',
           pdfAsset: UKG_ENGLISH_WORKBOOK_PDF,
         },
       ],
       variations: [],
-      addOns: [{name: 'English work book', pdfAsset: UKG_ENGLISH_WORK_BOOK_PDF }],
+      addOns: [],
     },
     {
       name: 'Math skill',
       core: [
+        {
+          name: 'Math Skill Book',
+          pdfAsset: UKG_MATHS_SKILLBOOK_PDF,
+        },
         {
           name: '1-100 and 1-100 number names',
           pdfAsset: UKG_1_100_AND_1_100_NUMBER_NAMES_PDF,

@@ -25,7 +25,8 @@ export const NUR_ASSESSMENT_PDF = require('./Nursery/Assessment.pdf') as number;
 export const NUR_RHYMES_AND_STORIES_PDF = require('./Nursery/Rhymes and stories.pdf') as number;
 export const NUR_ART_AND_CRAFT_PDF = require('./Nursery/Art and craft.pdf') as number;
 export const NUR_ENGLISH_WORK_BOOK_PDF = require('./Nursery/English Work book.pdf') as number;
-
+export const NUR_ENGLISH_SKILLBOOK_PDF = require('./Nursery/Nursery_English Skillbook.pdf') as number;
+export const NUR_MATHS_SKILLBOOK_PDF = require('./Nursery/Nursery Maths skillbook.pdf') as number;
 // LKG PDFs
 export const LKG_SMALL_VOWELS_PDF = require('./LKG/English skill book/Core/Small & vowels.pdf') as number;
 export const LKG_CAPS_VOWELS_PDF = require('./LKG/English skill book/Variation/caps + vowels.pdf') as number;
@@ -42,11 +43,14 @@ export const LKG_KANNADA_PDF = require('./LKG/Kannada.pdf') as number;
 export const LKG_HINDI_PDF = require('./LKG/Hindi.pdf') as number;
 export const LKG_TAMIL_PDF = require('./LKG/Tamil.pdf') as number;
 export const LKG_TELUGU_PDF = require('./LKG/Telugu.pdf') as number;
+export const LKG_ENGLISH_SKILLBOOK_PDF = require('./LKG/LKG_English skillbook.pdf') as number;
+export const LKG_MATHS_SKILLBOOK_PDF = require('./LKG/LKG_Maths skillbook.pdf') as number;
+
 
 // UKG PDFs
 export const UKG_ENGLISH_SKILL_PDF = require('./UKG/English Skill book/Core/without cursive + long vowels + blends + diagraphs + simple sentences.pdf') as number;
 export const UKG_CURSIVE_PDF = require('./UKG/English Skill book/Add on/Cursive.pdf') as number;
-export const UKG_ENGLISH_WORKBOOK_PDF = require('./UKG/English Skill book/Core/without cursive + long vowels + blends + diagraphs + simple sentences.pdf') as number;
+export const UKG_ENGLISH_WORKBOOK_PDF = require('./UKG/English Work book/Core/UKG_English_WB.pdf') as number;
 export const UKG_ENGLISH_WORK_BOOK_PDF = require('./UKG/English Work book/Core/English work book.pdf') as number;
 export const UKG_1_100_AND_1_100_NUMBER_NAMES_PDF = require('./UKG/Maths skill book/Core/1-100 & 1-100 NN.pdf') as number;
 export const UKG_1_100_AND_1_100_NUMBER_NAMES_WORKBOOK_PDF = require('./UKG/Maths work book/Core/1-100 & 1-100 NN.pdf') as number;
@@ -59,6 +63,9 @@ export const UKG_ART_AND_CRAFT_PDF = require('./UKG/Art & Craft.pdf') as number;
 export const UKG_KANNADA_PDF = require('./UKG/Kannada.pdf') as number;
 export const UKG_HINDI_PDF = require('./UKG/Hindi.pdf') as number;
 export const UKG_TAMIL_PDF = require('./UKG/Tamil.pdf') as number;
+export const UKG_ENGLISH_SKILLBOOK_PDF = require('./UKG/English SB.pdf') as number;
+export const UKG_MATHS_SKILLBOOK_PDF = require('./UKG/Maths SB.pdf') as number;
+
 
 // Add-ons PDFs
 export const ADD_ONS_ID_CARDS_PDF = require('./Add ons/ID cards.pdf') as number;
