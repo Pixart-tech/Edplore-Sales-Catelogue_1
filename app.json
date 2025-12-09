@@ -1,10 +1,12 @@
 {
   "expo": {
-    "name": "Edplore Sales Catalogue",
-    "slug": "edplore-sales-catalogue",
-    "version": "1.0.0",
+    "name": "Book Catelogue",
+    "slug": "edplore-products-catelogue",
+    "owner": "edplore",
+    "version": "2.0.0",
     "orientation": "portrait",
     "jsEngine": "hermes",
+    "icon": "./assets/BookCatelogue.png",
     "platforms": [
       "ios",
       "android",
@@ -16,21 +18,25 @@
     ],
     "web": {
       "bundler": "metro",
-      "output": "static"
+      "output": "single",
+      "favicon": "./assets/BookCatelogue.png",
+      "name": "Book Catelogue"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      "expo-font"
     ],
     "android": {
       "package": "com.praphul09.edploresalescatalogue",
-      "newArchEnabled": true
+      "newArchEnabled": true,
+      "apkOutputFormat": "default"
     },
     "extra": {
       "router": {
         "origin": false
       },
       "eas": {
-        "projectId": "2714fd4e-f025-470b-b4be-d34ee2859ee2"
+        "projectId": "df659534-0e4a-4f32-a22a-7f46d5f6b75a"
       }
     }
   }

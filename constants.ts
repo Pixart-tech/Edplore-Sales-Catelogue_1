@@ -299,7 +299,7 @@ export const CURRICULUM_DATA: Curriculum = {
         },
       ],
       variations: [],
-      addOns: [],
+      addOns: [{name: 'English work book', pdfAsset: UKG_ENGLISH_WORK_BOOK_PDF }],
     },
     {
       name: 'Math skill',
